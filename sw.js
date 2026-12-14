@@ -1,0 +1,1 @@
+const CACHE='anim-studio-mobile-v020';const FILES=['./','./index.html','./manifest.webmanifest','./src/app.js'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));self.addEventListener('fetch',e=>{if(e.request.url.includes('three.module.js'))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});

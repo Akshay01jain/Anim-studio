@@ -1,0 +1,10 @@
+{
+  "name": "Anim Studio Mobile",
+  "short_name": "Anim Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1017",
+  "theme_color": "#10131b",
+  "description": "Mobile-first 2D and 3D animation workspace",
+  "icons": []
+}
